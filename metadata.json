@@ -1,0 +1,6 @@
+{
+  "name": "Malta Student Visa Simulator",
+  "description": "Voice-only simulated student visa interview with an interactive Malta Visa Officer, featuring speech synthesis, active progress tracking, question deck practice, and a comprehensive performance evaluation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
